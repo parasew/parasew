@@ -1,3 +1,4 @@
+* [Critical Decentralisation Stage during 40c3](https://streaming.media.ccc.de/40c3/critical-decentralisation-cluster)
 * [Fully post-quantum Monero](https://github.com/monero-project/research-lab/issues/167)
 * [40C3: Model Citizens (2026)](https://events.ccc.de/en/category/40c3/)
 * [Snapintosh boots Apple macOS 27 on an ASUS Zenbook A16 Snapdragon](https://www.reddit.com/r/hackintosh/comments/1xd7z0l/snapintosh_has_macos_27_running_on_snapdragon/)
